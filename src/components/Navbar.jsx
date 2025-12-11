@@ -23,7 +23,7 @@ function Navbar() {
         </ul>
         <div className="searchBar">
           <div className="searchIconBar">
-            <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+            <i class="fa-solid fa-magnifying-glass"></i>
             <input type="text" placeholder="Search..." />
           </div>
 

@@ -128,9 +128,11 @@ header nav .searchBar button {
   color: #244f56;
   cursor: pointer;
   transition: background-color 0.3s, color 0.3s;
+  font-family: "Varela Round", sans-serif;
 }
 header nav .searchBar button:hover {
-  background-color: #e0e0e0;
+  background-color: #4b4949;
+  color: rgb(230, 230, 230);
 }
 header nav ul li a:hover {
   color: #000000;
@@ -146,11 +148,12 @@ header nav .buttons button {
   color: #244f56;
   cursor: pointer;
   transition: all ease-in-out .5s;
+  font-family: "Varela Round", sans-serif;
 }
 header nav .buttons button:hover {
   background-color: #302a2a;
   color: rgb(230, 230, 230);
-  font-weight: bold;
+  
 }
 .searchIconBar{
   display: flex;
@@ -164,5 +167,13 @@ header nav .buttons button:hover {
 }
 .searchIconBar:hover{
   box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
-  color: black;
+  transition: all ease .3s;
+}
+
+.searchIconBar input{
+  border: none;
+  outline: none;
+  background-color: transparent;
+  padding: 5px;
+  font-size: 16px;
 }
