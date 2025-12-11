@@ -1,0 +1,168 @@
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+   font-family: "Varela Round", sans-serif;
+  background-color: #244f56;
+}
+
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #a0b806;
+}
+
+header nav .logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+header nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  transition: all ease .3s;
+  
+}
+  
+header nav .searchBar {
+  display: flex;
+  align-items: center;
+}
+  
+header nav .searchBar input {
+  padding: 5px 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+}
+header nav .searchBar button {
+  padding: 6px 12px;
+  margin-left: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #244f56;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+header nav .searchBar button:hover {
+  background-color: #e0e0e0;
+}
+header nav ul li a:hover {
+  color: #000000;
+  font-weight: bold;
+} 
+header nav .buttons button {
+  padding: 6px 12px;
+  margin-left: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #244f56;
+  cursor: pointer;
+  transition: all ease-in-out .5s;
+}
+header nav .buttons button:hover {
+  background-color: #302a2a;
+  color: rgb(230, 230, 230);
+  font-weight: bold;
+}
+.searchIconBar{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #fdfdf9;
+  border-radius: 5px;
+  padding: 2px 0px 2px 8px;
+  ;
+  color: rgb(148, 146, 142);
+}
+.searchIconBar:hover{
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  color: black;
+}
